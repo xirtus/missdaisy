@@ -49,7 +49,7 @@ The inside is built the same way: seats with sewn cushions, a dashboard with lit
 
 ### From bicycles to fire engines
 
-There are 45 cars, buses and trucks and 21 two-wheelers so far, all named after fabrics. The two-wheelers lean, wheelie, hop and fall over, and they can be picked up again. [The full list](https://github.com/xirtus/Foreplay/tree/master/crates/foreplay-crumple#readme) says what each one is.
+There are more than 40 cars, buses and trucks and more than 20 two-wheelers so far, all named after fabrics. The two-wheelers lean, wheelie, hop and fall over, and they can be picked up again. [The full list](https://github.com/xirtus/Foreplay/tree/master/crates/foreplay-crumple#readme) says what each one is.
 
 ![Four motorcycles: a red sports machine, a long-forked chopper, a teal cruiser and a dirt bike](docs/media/four-bikes.jpg)
 
