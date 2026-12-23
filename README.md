@@ -49,9 +49,20 @@ The inside is built the same way: seats with sewn cushions, a dashboard with lit
 
 ### From bicycles to fire engines
 
-There are more than 40 cars, buses and trucks and more than 20 two-wheelers so far, all named after fabrics. The two-wheelers lean, wheelie, hop and fall over, and they can be picked up again. [The full list](https://github.com/xirtus/Foreplay/tree/master/crates/foreplay-crumple#readme) says what each one is.
+There are 50 base cars, buses and trucks (with 19 second closer drawings and variants, including `Madras-v2`, `Batik-v2`, `Chiffon-v2` and `Lame-v2`) and 21 two-wheelers so far, all named after fabrics. The two-wheelers lean, wheelie, hop and fall over, and they can be picked up again. [The full list](https://github.com/xirtus/Foreplay/tree/master/crates/foreplay-crumple#readme) says what each one is.
 
 ![Four motorcycles: a red sports machine, a long-forked chopper, a teal cruiser and a dirt bike](docs/media/four-bikes.jpg)
+
+### Crashes you feel, traffic, windscreens and small dents
+
+Recent additions landed in [Foreplay](https://github.com/xirtus/Foreplay) extend the live crash loop beyond big crumple folds:
+
+- **Felt impacts and dangling panels (`#414`):** `Vehicle::lurch` moves the driver's head, back and chase camera on hard stops and hits (with sparks, dust, grit and a brief slow-motion hold via `Garage::hold`). `Wreck::unzip` (`foreplay-crumple/src/live/dangle.rs`) leaves outer panels that lost half their joints hanging from remaining bolts or hinges, dragging with sparks until they drop off.
+- **Traffic with real cars and distracted drivers (`#418`):** `foreplay-showcase/src/play/traffic.rs` puts Eris's drivers (`Driver::of`) into part-built cars with their own haste, following distance and attention lapses. After a hit, drivers are dazed or out cold, stop, come round and drive on in what is left of the car.
+- **At the wheel and airbags (`#443`):** `Cockpit` reads rim thickness and hand positions from each car's drawing (`held_at`, `on_rim`), the wheel turns with `Vehicle::helm`, airbags fire past a 20 km/h forward impact (`Vehicle::airbags`, `play/drive/airbag.rs`), and `live/cowl.rs` keeps the hood out of the cabin while riding up the windscreen.
+- **Laminated windscreens (`#450`):** `live/crack.rs` keeps up to five spiderweb cracks per pane (from 6 mm frame bends, hood impacts and bullet holes) and holds the glass in its frame until the frame lets go.
+- **Small dents and solid cars (`#452`):** `live/dent.rs` and `Vehicle::struck` dent sheet metal below crash-node size from kicks, punches, swung blades, bullets and parking bumps (cumulative hits, bumper and door forgiveness thresholds, plastic recovery, side windows shattering above 45 J), and cars are solid to people on foot.
+- **On the island (`#442`, `#453`):** `foreplay-tessera-scatter/examples/isla` puts a drivable car beside a breakable house (`foreplay_hometown::block`) and spawns up to 28 nearby `foreplay-crumple` cars running on Eris's errands alongside 72 people.
 
 ## Try it
 
@@ -97,6 +108,7 @@ To add a vehicle of your own, read [Making a car](https://github.com/xirtus/Fore
 - Two crash tests just miss their limits: engine damage in the 35 mph wall crash, and the momentum kept when one car hits another in the side.
 - Many cabins are simpler than the one shown here.
 - Lamps do not switch on yet, and their ribbed glass shows only in the still pictures and films, not in the game.
+- Background traffic cars on the island do not have visible drivers yet.
 - You cannot take parts off by hand in the game yet, only from code.
 
 ## Licence and names
