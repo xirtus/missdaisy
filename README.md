@@ -25,7 +25,7 @@ Measured on flat, dry asphalt with the bench below:
 
 ### Suspension, ordinary and active
 
-Every wheel has its own spring and damper and follows the ground under it. Active suspension holds the body level instead. Here the same car crosses the same bumps twice with 55 loose glasses on its hood: with active suspension it leans 0.13 degrees and all of them stay up, on ordinary springs it leans 3 degrees and 54 fall. The glasses are simulated, not animated. Active suspension is in [an open pull request](https://github.com/xirtus/Foreplay/pull/340).
+Every wheel has its own spring and damper and follows the ground under it. Active suspension holds the body level instead. Here the same car crosses the same bumps twice with 55 loose glasses on its hood: with active suspension it leans 0.13 degrees and all of them stay up, on ordinary springs it leans 3 degrees and 54 fall. The glasses are simulated, not animated. The code is in [`level.rs`](https://github.com/xirtus/Foreplay/blob/master/crates/foreplay-gameplay/src/vehicle/level.rs).
 
 ![Two views of one car crossing speed bumps: the tower of glasses stands with active suspension and falls on ordinary springs](docs/media/level-ride.webp)
 
@@ -49,7 +49,7 @@ The inside is built the same way: seats with sewn cushions, a dashboard with lit
 
 ### From bicycles to fire engines
 
-There are 42 cars, buses and trucks and 15 two-wheelers so far, all named after fabrics. The two-wheelers lean, wheelie, hop and fall over, and they can be picked up again. [The full list](https://github.com/xirtus/Foreplay/tree/master/crates/foreplay-crumple#readme) says what each one is.
+There are 43 cars, buses and trucks and 15 two-wheelers so far, all named after fabrics. The two-wheelers lean, wheelie, hop and fall over, and they can be picked up again. [The full list](https://github.com/xirtus/Foreplay/tree/master/crates/foreplay-crumple#readme) says what each one is.
 
 ![Four motorcycles: a red sports machine, a long-forked chopper, a teal cruiser and a dirt bike](docs/media/four-bikes.jpg)
 
