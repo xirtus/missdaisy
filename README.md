@@ -96,7 +96,7 @@ To add a vehicle of your own, read [Making a car](https://github.com/xirtus/Fore
 - Each car's weight, balance and inertia do not yet come from its own parts.
 - Two crash tests just miss their limits: engine damage in the 35 mph wall crash, and the momentum kept when one car hits another in the side.
 - Many cabins are simpler than the one shown here.
-- Lamps still look too flat. They need ribbed lenses that bend the light.
+- Lamps do not switch on yet, and their ribbed glass shows only in the still pictures and films, not in the game.
 - You cannot take parts off by hand in the game yet, only from code.
 
 ## Licence and names
